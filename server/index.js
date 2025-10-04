@@ -3,7 +3,7 @@ import cors from "cors";
 import "dotenv/config";
 import connectDB from "./config/Dbconnect.js";
 import connectCloudinary from "./config/Cloudinary.js";
-import userRoute from "./routes/UserRoutes.js";
+import userRoute from "./routes/userRoutes.js";
 import productRoute from "./routes/productRoutes.js";
 import cartRoute from "./routes/cartRoute.js";
 import orderRoute from "./routes/orderRoute.js";
